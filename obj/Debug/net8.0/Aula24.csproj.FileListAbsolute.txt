@@ -1,0 +1,14 @@
+C:\Visual Studio\C#Projects\Aula24\bin\Debug\net8.0\Aula24.exe
+C:\Visual Studio\C#Projects\Aula24\bin\Debug\net8.0\Aula24.deps.json
+C:\Visual Studio\C#Projects\Aula24\bin\Debug\net8.0\Aula24.runtimeconfig.json
+C:\Visual Studio\C#Projects\Aula24\bin\Debug\net8.0\Aula24.dll
+C:\Visual Studio\C#Projects\Aula24\bin\Debug\net8.0\Aula24.pdb
+C:\Visual Studio\C#Projects\Aula24\obj\Debug\net8.0\Aula24.GeneratedMSBuildEditorConfig.editorconfig
+C:\Visual Studio\C#Projects\Aula24\obj\Debug\net8.0\Aula24.AssemblyInfoInputs.cache
+C:\Visual Studio\C#Projects\Aula24\obj\Debug\net8.0\Aula24.AssemblyInfo.cs
+C:\Visual Studio\C#Projects\Aula24\obj\Debug\net8.0\Aula24.csproj.CoreCompileInputs.cache
+C:\Visual Studio\C#Projects\Aula24\obj\Debug\net8.0\Aula24.dll
+C:\Visual Studio\C#Projects\Aula24\obj\Debug\net8.0\refint\Aula24.dll
+C:\Visual Studio\C#Projects\Aula24\obj\Debug\net8.0\Aula24.pdb
+C:\Visual Studio\C#Projects\Aula24\obj\Debug\net8.0\Aula24.genruntimeconfig.cache
+C:\Visual Studio\C#Projects\Aula24\obj\Debug\net8.0\ref\Aula24.dll
